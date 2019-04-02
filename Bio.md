@@ -1,3 +1,4 @@
+![](UX-Portfolio/me.jpeg       )
 #300 word bio
 My name is Devan Talley and I am a recent graduate from Eastern Washington University. I received a Bachelor’s Degree in Visual Communication Design, a minor in Entrepreneurship, and a certificate in User Experience Design. Last spring, I interned with an all in one graphic design agency covering advertising, branding, and videography. At MojoLab, I gained experience in social media marketing, collaborating with clients, logo design, and teamwork. Learning from this experience, I am planning to complete several more internships in the Seattle area to further expand my knowledge in User Experience Design.
 
