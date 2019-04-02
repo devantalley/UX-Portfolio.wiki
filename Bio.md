@@ -1,14 +1,15 @@
 ![](https://github.com/devantalley/UX-Portfolio/blob/master/me.jpeg?raw=true)
-#300 word bio
+# 300 word bio
 My name is Devan Talley and I am a recent graduate from Eastern Washington University. I received a Bachelor’s Degree in Visual Communication Design, a minor in Entrepreneurship, and a certificate in User Experience Design. Last spring, I interned with an all in one graphic design agency covering advertising, branding, and videography. At MojoLab, I gained experience in social media marketing, collaborating with clients, logo design, and teamwork. Learning from this experience, I am planning to complete several more internships in the Seattle area to further expand my knowledge in User Experience Design.
 
 As soon as I could start walking, I started playing soccer. This game has taught me so many life lessons and skills I use in everyday life. It taught me that there is no "I" in team. Working together and pushing each other to be the best on and off the pitch makes a team successful. Soccer also pushed me to never give up even when things get tough. Always strive toward your goal no matter how difficult it the task may be. The only sure path to success is through hard work. This game has shaped me to be a team leader that wants to motivate others to be the best they can be. Being the team captain opened my eyes to the fact that Leadership is practiced not so much in words, but as in attitude and action. These skills will forever be used in my career and life.
 
-#150 Word bio
+# 150 Word bio
 My name is Devan Talley and I am a recent graduate from Eastern Washington University. I received a Bachelor’s Degree in Visual Communication Design, a minor in Entrepreneurship, and a certificate in User Experience Design. Last spring, I interned with an all in one graphic design agency covering advertising, branding, and videography. At MojoLab, I gained experience in social media marketing, collaborating with clients, logo design, and teamwork. Learning from this experience, I am planning to complete several more internships in the Seattle area to further expand my design knowledge.
 
 Being a team leader is very important to me as I want to lead others to imprint a positive mark on our society. Playing collegiate soccer for four years has taught me to work well with others and to problem solve. Also, being the team captain has showed me that you can never give up on your team even when things get rough.
 
-#75 word bio
+# 75 word bio
 My name is Devan Talley and I recently graduated from Eastern Washington University. I received a Bachelor’s Degree in Visual Communication Design, a minor in Entrepreneurship, and a certificate in User Experience Design. Last Spring, I worked with a graphic design company, MojoLab, as an intern expanding my experience in logo design, social media marketing, and videography. Before that, I was a student-athlete for four years as team captain winning two Big Sky League Championships.
-#Elevator Pitch
+
+# Elevator Pitch
