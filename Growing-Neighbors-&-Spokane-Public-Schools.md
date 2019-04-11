@@ -1,0 +1,2 @@
+### Overview
+This case study examines community gardens in the Spokane area to increase understanding of community gardens and apply what is learned to Spokane Public Schools. Like Growing Neighbors, we believe that incorporating garden-based learning into Spokane Public Schools’ curriculum's would majorly benefit students.
