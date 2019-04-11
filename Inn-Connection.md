@@ -1,0 +1,2 @@
+### Overview
+The inland Northwest Nature Connection unites community and nature through education and recreation programs that cultivate an informed and engaged community. Thanks to donors, Inn connection is able to provide outdoor experiences to all interested students and community members regardless of their ability to pay. Inn Connection wants to identify change in Spokane creating equal opportunity for all students.
