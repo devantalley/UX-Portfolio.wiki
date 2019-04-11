@@ -1,0 +1,1 @@
+SPACED is a space travel company providing the ultimate experience for outer space travel with feature destinations like the Moon, Mars, Earth, and Europa. One of our top features is our cheeky customer service and speed—we can get you anywhere safely in our universe within 1 day.
