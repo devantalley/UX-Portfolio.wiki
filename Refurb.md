@@ -1,0 +1,2 @@
+### Overview
+After gathering App Evaluations and Redesigns from my UX 1 classmates, we needed a website to host them! Refurb is a website designed to showcase the works of UX 1 students at Eastern Washington University. Here, students can upload their files to their profiles for faculty and potential employers, always having your work available no matter where you are. Refurb uses responsive web design so whether we're on a laptop, phone, or tablet, browsing this content should be seamless.
